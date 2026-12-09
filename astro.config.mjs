@@ -45,7 +45,7 @@ export default defineConfig({
             './src/styles/global.css',
          ],
           social: [
-            { icon: 'github', label: 'GitHub', href: 'https://github.com/epistola' }
+            { icon: 'github', label: 'GitHub', href: 'https://github.com/epistola-app' }
           ],
           sidebar: [
               { label: 'Samenvatting', link: '/samenvatting' },
